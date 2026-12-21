@@ -1,10 +1,14 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
-import { HomePage } from './pages/Home.page';
+import { EventPage } from './pages/Event.page';
 
 const router = createBrowserRouter([
   {
     path: '/',
-    element: <HomePage />,
+    element: <EventPage />,
+  },
+  {
+    path: '/:eventId',
+    element: <EventPage />,
   },
 ]);
 

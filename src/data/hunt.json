@@ -2,7 +2,9 @@
   "easy": [
     { "id": "Easy 1", "mobs": [{ "count": 50, "name": "Miyabi Doll" }, { "count": 50, "name": "Firelock Soldier" }] },
     { "id": "Easy 2", "mobs": [{ "count": 40, "name": "Nightmare" }, { "count": 50, "name": "Sohee" }] },
-    { "id": "Easy 3", "mobs": [{ "count": 30, "name": "Quve" }, { "count": 30, "name": "Hylozoist" }, { "count": 30, "name": "Lude" }] }
+    { "id": "Easy 3", "mobs": [{ "count": 30, "name": "Quve" }, { "count": 30, "name": "Hylozoist" }, { "count": 30, "name": "Lude" }] },
+    { "id": "Easy 4", "mobs": [{ "count": 30, "name": "Whisper" }, { "count": 30, "name": "Deviruchi" }] },
+    { "id": "Easy 5", "mobs": [{ "count": 30, "name": "Verit" }, { "count": 60, "name": "Mummy" }] }
   ],
   "hard": [
     { "id": "Hard 1", "mobs": [{ "count": 24, "name": "Laurell Weinder" }, { "count": 30, "name": "Remover" }] },
