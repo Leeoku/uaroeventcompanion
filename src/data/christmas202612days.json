@@ -1,0 +1,76 @@
+{
+    "days": [
+        {
+            "day": 1,
+            "type": "Talk",
+            "targets": [
+            ],
+            "startLocation": "/navi xmas 145/234",
+            "startNpcName": "Santa",
+            "endLocation": "/navi xmas 145/234",
+            "endNpcName": "Santa",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Whiskers",
+                    "location": "/navi xmas 148/94"
+                },
+                {
+                    "name": "Poppy",
+                    "location": "/navi xmas 83/143"
+                }
+            ],
+            "zone": "Lutie"
+        },
+        {
+            "day": 2,
+            "type": "Kill",
+            "targets": [
+                {
+                    "count": 12,
+                    "name": "Garling"
+                },
+                {
+                    "count": 10,
+                    "name": "Skelion"
+                },
+                {
+                    "count": 40,
+                    "name": "Quve"
+                }
+            ],
+            "startLocation": "/navi nif_fild01 234/249",
+            "startNpcName": "Apprentice Gravekeeper",
+            "endLocation": "/navi nif_fild01 234/249",
+            "endNpcName": "Apprentice Gravekeeper",
+            "items": [],
+            "npcs": [],
+            "zone": "Niflheim Event Dungeon"
+        },
+        {
+            "day": 3,
+            "type": "Gather",
+            "targets": [],
+            "startLocation": "/navi alberta 220/30",
+            "startNpcName": "Old Sage of Bones",
+            "endLocation": "/navi alberta 220/30",
+            "endNpcName": "Old Sage of Bones",
+            "items": [
+                {
+                    "itemName": "Skelion Bone Fragments",
+                    "count": "25",
+                    "monster": "Any undead lvl 50+",
+                    "soldByVendor": false
+                },
+                {
+                    "itemName": "Corrupted Soul",
+                    "count": "5",
+                    "monster": "Any undead lvl 50+",
+                    "soldByVendor": false
+                }
+            ],
+            "npcs": [],
+            "zone": "Niflheim Event Dungeon"
+        }
+    ]
+}
