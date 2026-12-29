@@ -1,45 +1,56 @@
 import { Container, Table, Group } from "@mantine/core";
 import christmas202612days from "../../data/christmas202612days.json"
 import { IconCopy } from "@tabler/icons-react";
+import { useClipboard } from '@mantine/hooks';
 
 function The12DaysTable() {
+    const clipboard = useClipboard({timeout: 500})
+    
+    function handleCopy(text:string){
+      return () => clipboard.copy(text)
+    }
 const data = christmas202612days;
   const rowData = data.days.map((day)=>{
-    const targetRowCount = day.targets.length !== 0 ? day.targets.length : day.items.length
-    // if (day.type === "Talk") {
-    //   return day.npcs.map((target, i) => (
-    //     <Table.Tr key={`hunt-days-${day.day}-${i}`}>
-    //       {i === 0 && (
-    //         <>
-    //           <Table.Td rowSpan={targetRowCount}>{day.day}</Table.Td>
-    //           <Table.Td rowSpan={targetRowCount}>{day.type}</Table.Td>
-    //           <Table.Td rowSpan={targetRowCount}>{day.startNpcName}</Table.Td>
-    //           <Table.Td rowSpan={targetRowCount}>
-    //             <Group gap="xs" justify="center">
-    //               {day.startLocation} 
-    //               {/* <IconCopy onClick={handleCopy(day.startLocation)}/> */}
-    //             </Group>
-    //           </Table.Td>
-    //           <Table.Td rowSpan={targetRowCount}>{day.endNpcName}</Table.Td>
-    //           <Table.Td rowSpan={targetRowCount}>
-    //             <Group gap="xs" justify="center">
-    //             {day.endLocation}
-    //             {/* <IconCopy onClick={handleCopy(day.endLocation)}/> */}
-    //             </Group>
-    //             </Table.Td> 
-    //           <Table.Td rowSpan={targetRowCount}>{day.zone}</Table.Td>
-    //         </>
+  const targetRowCount =
+    (day.targets?.length ?? 0) +
+    (day.items?.length ?? 0) +
+    (day.npcs?.length ?? 0);
+    if (day.type === "Talk") {
+      return day.npcs.map((target, i) => (
+        <Table.Tr key={`hunt-days-${day.day}-${i}`}>
+          {i === 0 && (
+            <>
+              <Table.Td rowSpan={targetRowCount}>{day.day}</Table.Td>
+              <Table.Td rowSpan={targetRowCount}>{day.type}</Table.Td>
+              <Table.Td rowSpan={targetRowCount}>{day.startNpcName}</Table.Td>
+              <Table.Td rowSpan={targetRowCount}>
+                <Group gap="xs" justify="center">
+                  {day.startLocation} 
+                  {/* <IconCopy onClick={handleCopy(day.startLocation)}/> */}
+                </Group>
+              </Table.Td>
+              <Table.Td rowSpan={targetRowCount}>{day.endNpcName}</Table.Td>
+              <Table.Td rowSpan={targetRowCount}>
+                <Group gap="xs" justify="center">
+                {day.endLocation}
+                {/* <IconCopy onClick={handleCopy(day.endLocation)}/> */}
+                </Group>
+                </Table.Td> 
+              <Table.Td rowSpan={targetRowCount}>{day.zone}</Table.Td>
+            </>
             
-    //       )}
-    //           <Table.Td>{target.name}</Table.Td>
-    //           <Table.Td>{target.count}</Table.Td>
-    //           <Table.Td></Table.Td>
-    //           <Table.Td></Table.Td>
-    //           <Table.Td></Table.Td>
-    //           <Table.Td></Table.Td>
-    //     </Table.Tr>
-    //   ))
-    // }
+          )}
+              <Table.Td></Table.Td>
+              <Table.Td></Table.Td>
+              <Table.Td></Table.Td>
+              <Table.Td></Table.Td>
+              <Table.Td></Table.Td>
+              <Table.Td></Table.Td>
+              <Table.Td>{target.name}</Table.Td>
+              <Table.Td>{target.location}</Table.Td>
+        </Table.Tr>
+      ))
+    }
     // if (day.type === "Kill") {
     //   return day.targets.map((target, i) => (
     //     <Table.Tr key={`hunt-days-${day.day}-${i}`}>
@@ -132,12 +143,13 @@ const data = christmas202612days;
             <Table.Th>Count</Table.Th>
             <Table.Th>Monster Drop</Table.Th>
             <Table.Th>Sold By Vendor</Table.Th>
+            <Table.Th>NPC Name</Table.Th>
             <Table.Th>NPC Location</Table.Th>
           </Table.Tr>
         </Table.Tbody>
-        {/* <Table.Tbody>
+        <Table.Tbody>
           {rowData}
-        </Table.Tbody> */}
+        </Table.Tbody>
       </Table>
     </Container>
   );

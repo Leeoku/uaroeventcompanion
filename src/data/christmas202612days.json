@@ -7,8 +7,8 @@
             ],
             "startLocation": "/navi xmas 145/234",
             "startNpcName": "Santa",
-            "endLocation": "/navi xmas 145/234",
-            "endNpcName": "Santa",
+            "endLocation": "/navi xmas 132/232",
+            "endNpcName": "Troubled Cookie",
             "items": [],
             "npcs": [
                 {
@@ -20,7 +20,8 @@
                     "location": "/navi xmas 83/143"
                 }
             ],
-            "zone": "Lutie"
+            "zone": "Lutie",
+            "description": "Talk to various npc"
         },
         {
             "day": 2,
@@ -71,6 +72,48 @@
             ],
             "npcs": [],
             "zone": "Niflheim Event Dungeon"
+        },
+        {
+            "day": 11,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi xmas 145/234",
+            "startNpcName": "Santa",
+            "endLocation": "/navi xmas 145/234",
+            "endNpcName": "Santa",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Eccentric Girl",
+                    "location": "/navi xmas 149/301"
+                },
+                {
+                    "name": "Reliable Girl",
+                    "location": "/navi xmas 114/290"
+                },
+                                {
+                    "name": "Noble Boy",
+                    "location": "/navi xmas 114/290"
+                },
+                {
+                    "name": "Hiding Boy",
+                    "location": "/navi xmas 213/160"
+                },
+                                {
+                    "name": "Cozy Girl",
+                    "location": "/navi xmas 139/130"
+                },
+                {
+                    "name": "Teddy Boy",
+                    "location": "/navi xmas 72/107"
+                },
+                                {
+                    "name": "Reliable Girl",
+                    "location": "/navi xmas 141/54"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Talk to various npc"
         }
     ]
 }
