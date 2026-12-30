@@ -32,7 +32,7 @@
                 }
             ],
             "npcs": [],
-            "zone": "Lutie Field",
+            "zone": "xmas_fild01 (Map between Aldebaran and Lutie)",
             "description": "Kill mobs and gather items"
         },
         {
@@ -50,7 +50,7 @@
                     "location": "/navi xmas 173/234"
                 }
             ],
-            "zone": "Lutie Field",
+            "zone": "xmas_fild01 (Map between Aldebaran and Lutie)",
             "description": "Craft 2 Christmas Boxes"
         },
         {
@@ -168,7 +168,7 @@
             "endNpcName": "Troubed Cookie",
             "items": [],
             "npcs": [],
-            "zone": "Lutie Field"
+            "zone": "xmas_fild01 (Map between Aldebaran and Lutie)"
         },
         {
             "day": 3,
@@ -199,7 +199,7 @@
                 }
             ],
             "npcs": [],
-            "zone": "Lutie Field",
+            "zone": "xmas_fild01 (Map between Aldebaran and Lutie)",
             "description": "Gather items. Use raccoon bait from Santa to get socks. See Day 0.2 quest for Christmas Present crafting"
         },
         {
