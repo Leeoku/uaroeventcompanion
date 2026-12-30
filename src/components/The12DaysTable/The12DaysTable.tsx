@@ -68,7 +68,7 @@ function The12DaysTable() {
                     Talk
                   </Badge>
                   {`${npc.name} - ${npc.location}`}
-                  <IconCopy onClick={handleCopy(day.endLocation)} />
+                  <IconCopy onClick={handleCopy(npc.location)} />
                 </List.Item>
               ))}
           </List>
