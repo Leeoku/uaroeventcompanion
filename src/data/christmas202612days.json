@@ -32,7 +32,7 @@
                 }
             ],
             "npcs": [],
-            "zone": "Lutie",
+            "zone": "Lutie Field",
             "description": "Kill mobs and gather items"
         },
         {
@@ -50,7 +50,7 @@
                     "location": "/navi xmas 173/234"
                 }
             ],
-            "zone": "Lutie",
+            "zone": "Lutie Field",
             "description": "Craft 2 Christmas Boxes"
         },
         {
@@ -199,7 +199,7 @@
                 }
             ],
             "npcs": [],
-            "zone": "Lutie",
+            "zone": "Lutie Field",
             "description": "Gather items. Use raccoon bait from Santa to get socks. Each present costs 2 Christmas Hats + 1 Christmas Sock from Gift Machine /navi xmas 172/235"
         },
         {
