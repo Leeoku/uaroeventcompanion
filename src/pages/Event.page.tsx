@@ -1,4 +1,4 @@
-import { Anchor, Box, Center, Tabs, Text, Title } from "@mantine/core";
+import { Anchor, Box, Center, Tabs, Text, Title, Flex } from "@mantine/core";
 import { useState } from "react";
 import { getEventConfig } from "@/events/events";
 import {useParams} from "react-router-dom"
@@ -17,10 +17,16 @@ export function EventPage() {
       <Center>
         <Title>{config.eventName}</Title>
       </Center>
-      <Text ta="left" py="xl">
+      <Flex justify="space-between">
+        <Text ta="left" py="md">
         See official event documentation
         <Anchor href={config.wikiLink}> here</Anchor>
-      </Text>
+        </Text>
+        <Text ta="right" py="md">
+          Credits: Angel of Asgard, Sidaris
+        </Text>
+      </Flex>
+      
       <Tabs
         onChange={setTab}
         value={activeTab}

@@ -1,10 +1,140 @@
 {
     "days": [
         {
+            "day": 0.1,
+            "type": "Gather/Kill",
+            "targets": [
+                {
+                    "count": 5,
+                    "name": "Naughty Goblin"
+                },
+                {
+                    "count": 5,
+                    "name": "Naughty Goblin"
+                }
+            ],
+            "startLocation": "/navi xmas 145/234",
+            "startNpcName": "Santa",
+            "endLocation": "/navi xmas 132/232",
+            "endNpcName": "Troubled Cookie",
+            "items": [
+                {
+                    "itemName": "Christmas Hat",
+                    "count": "10",
+                    "monster": "Naughty Orc/Naughty Goblin",
+                    "soldByVendor": false
+                },
+                {
+                    "itemName": "Christmas Sock",
+                    "count": "5",
+                    "monster": "Naughty Raccoon",
+                    "soldByVendor": false
+                }
+            ],
+            "npcs": [],
+            "zone": "Lutie",
+            "description": "Kill mobs and gather items"
+        },
+        {
+            "day": 0.2,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi xmas 145/234",
+            "startNpcName": "Santa",
+            "endLocation": "/navi xmas 132/232",
+            "endNpcName": "Troubled Cookie",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Gift Machine",
+                    "location": "/navi xmas 173/234"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Craft 2 Christmas Boxes"
+        },
+        {
+            "day": 0.3,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi xmas 145/234",
+            "startNpcName": "Santa",
+            "endLocation": "/navi xmas 132/232",
+            "endNpcName": "Troubled Cookie",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Eccentric Girl",
+                    "location": "/navi xmas 149/301"
+                },
+                {
+                    "name": "Reliable Girl",
+                    "location": "/navi xmas 114/290"
+                },
+                {
+                    "name": "Noble Boy",
+                    "location": "/navi xmas 114/290"
+                },
+                {
+                    "name": "Hiding Boy",
+                    "location": "/navi xmas 213/160"
+                },
+                {
+                    "name": "Cozy Girl",
+                    "location": "/navi xmas 139/130"
+                },
+                {
+                    "name": "Teddy Boy",
+                    "location": "/navi xmas 72/107"
+                },
+                {
+                    "name": "Chilly Boy",
+                    "location": "/navi xmas 140/55"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Deliver presents to npcs with Santa outfit equipped (pick 4)"
+        },
+        {
+            "day": 0.4,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "",
+            "startNpcName": "",
+            "endLocation": "/navi xmas 145/234",
+            "endNpcName": "Foreign Girl",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Foreign Girl",
+                    "location": "/navi xmas 145/234"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Deliver presents to npcs with Santa outfit equipped"
+        },
+        {
+            "day": 0.5,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "",
+            "startNpcName": "",
+            "endLocation": "/navi xmas 145/234",
+            "endNpcName": "Santa",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Santa",
+                    "location": "/navi xmas 145/234"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Talk to various npc"
+        },
+        {
             "day": 1,
             "type": "Talk",
-            "targets": [
-            ],
+            "targets": [],
             "startLocation": "/navi xmas 145/234",
             "startNpcName": "Santa",
             "endLocation": "/navi xmas 132/232",
@@ -28,50 +158,239 @@
             "type": "Kill",
             "targets": [
                 {
-                    "count": 12,
-                    "name": "Garling"
-                },
-                {
-                    "count": 10,
-                    "name": "Skelion"
-                },
-                {
-                    "count": 40,
-                    "name": "Quve"
+                    "count": 5,
+                    "name": "Antonio"
                 }
             ],
-            "startLocation": "/navi nif_fild01 234/249",
-            "startNpcName": "Apprentice Gravekeeper",
-            "endLocation": "/navi nif_fild01 234/249",
-            "endNpcName": "Apprentice Gravekeeper",
+            "startLocation": "/navi xmas 132/232",
+            "startNpcName": "Troubed Cookie",
+            "endLocation": "/navi xmas 132/232",
+            "endNpcName": "Troubed Cookie",
             "items": [],
             "npcs": [],
-            "zone": "Niflheim Event Dungeon"
+            "zone": "Lutie Field"
         },
         {
             "day": 3,
             "type": "Gather",
             "targets": [],
-            "startLocation": "/navi alberta 220/30",
-            "startNpcName": "Old Sage of Bones",
-            "endLocation": "/navi alberta 220/30",
-            "endNpcName": "Old Sage of Bones",
+            "startLocation": "/navi xmas 162/156",
+            "startNpcName": "Doting Mother",
+            "endLocation": "/navi xmas 162/156",
+            "endNpcName": "Doting Mother",
             "items": [
                 {
-                    "itemName": "Skelion Bone Fragments",
-                    "count": "25",
-                    "monster": "Any undead lvl 50+",
+                    "itemName": "Christmas Present",
+                    "count": "2",
+                    "monster": "Gift Machine",
                     "soldByVendor": false
                 },
                 {
-                    "itemName": "Corrupted Soul",
+                    "itemName": "Christmas Hat",
                     "count": "5",
-                    "monster": "Any undead lvl 50+",
+                    "monster": "Naughty Orc/Naughty Goblin",
+                    "soldByVendor": false
+                },
+                {
+                    "itemName": "Christmas Sock",
+                    "count": "5",
+                    "monster": "Naughty Raccoon",
                     "soldByVendor": false
                 }
             ],
             "npcs": [],
-            "zone": "Niflheim Event Dungeon"
+            "zone": "Lutie",
+            "description": "Gather items. Use raccoon bait from Santa to get socks. Each present costs 2 Christmas Hats + 1 Christmas Sock from Gift Machine /navi xmas 172/235"
+        },
+        {
+            "day": 4,
+            "type": "Talk & Gather",
+            "targets": [],
+            "startLocation": "/navi xmas 180/208",
+            "startNpcName": "Enjoy",
+            "endLocation": "/navi xmas 180/208",
+            "endNpcName": "Enjoy",
+            "items": [
+                {
+                    "itemName": "Dead Branch",
+                    "count": "5",
+                    "monster": "Enchanted Peach Tree",
+                    "soldByVendor": false
+                }
+            ],
+            "npcs": [
+                {
+                    "name": "Happy Merry",
+                    "location": "/navi xmas 98/215"
+                },
+                {
+                    "name": "Christ",
+                    "location": "/navi xmas 95/120"
+                },
+                {
+                    "name": "Mass",
+                    "location": "/navi xmas 200/120"
+                },
+                {
+                    "name": "Event",
+                    "location": "/navi xmas 125/56"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Talk to NPCs and bring Enjoy 5 Dead Branches"
+        },
+        {
+            "day": 5,
+            "type": "Kill",
+            "targets": [
+                {
+                    "count": 200,
+                    "name": "Any"
+                }
+            ],
+            "startLocation": "/navi xmas 153/84",
+            "startNpcName": "Menacing Adult",
+            "endLocation": "/navi xmas 153/84",
+            "endNpcName": "Menacing Adult",
+            "items": [],
+            "npcs": [],
+            "zone": "Any",
+            "description": "Kill any mobs"
+        },
+        {
+            "day": 6,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi xmas 110/282",
+            "startNpcName": "Ooholy",
+            "endLocation": "/navi xmas 110/282",
+            "endNpcName": "Ooholy",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Deviruchi",
+                    "location": "Spawns around the map"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Find the deviruchis around the map"
+        },
+        {
+            "day": 7,
+            "type": "Gather",
+            "targets": [],
+            "startLocation": "/navi xmas 125/182",
+            "startNpcName": "Caroller",
+            "endLocation": "/navi xmas 125/182",
+            "endNpcName": "Caroller",
+            "items": [
+                {
+                    "itemName": "Trunk",
+                    "count": "30",
+                    "monster": "Assault, Clock, Willow, etc...",
+                    "soldByVendor": false
+                },
+                {
+                    "itemName": "Sticky Mucus",
+                    "count": "30",
+                    "monster": "Zenorc, Orc Zombie, Poring, etc...",
+                    "soldByVendor": false
+                },
+                {
+                    "itemName": "Christmas Sock",
+                    "count": "10",
+                    "monster": "Naughty Raccoon",
+                    "soldByVendor": false
+                },
+                {
+                    "itemName": "3 carat diamond",
+                    "count": "5",
+                    "monster": "",
+                    "soldByVendor": true
+                }
+            ],
+            "npcs": [
+                {
+                    "name": "Blacksmith Miner",
+                    "location": "/navi mjolnir_02 85/364"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Gather items from monsters or buy from market. 3carat diamonds can be bought from Blacksmith Miner"
+        },
+        {
+            "day": 8,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi xmas 202/138",
+            "startNpcName": "Union Commander",
+            "endLocation": "/navi xmas 202/138",
+            "endNpcName": "Union Commander",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Dark Lord/Succubus",
+                    "location": "/navi xmas 141/172"
+                },
+                {
+                    "name": "Drop Machines",
+                    "location": "/navi xmas 109/147"
+                },
+                {
+                    "name": "Preneten",
+                    "location": "/navi xmas 127/115"
+                },
+                {
+                    "name": "Raffini Boy",
+                    "location": "/navi xmas 168/163"
+                },
+                {
+                    "name": "Frightened Man",
+                    "location": "/navi xmas 180/149"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Break up all the NPC couples by selecting an option"
+        },
+        {
+            "day": 9,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi xmas 128/140",
+            "startNpcName": "Card Dealer Jakk",
+            "endLocation": "/navi xmas 128/140",
+            "endNpcName": "Card Dealer Jakk",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Card Dealer Jakk",
+                    "location": "/navi xmas 128/140"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Win 3/5 guessing Poring, Angeling, Ghostring"
+        },
+        {
+            "day": 10,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi prontera 146/233",
+            "startNpcName": "Snower",
+            "endLocation": "/navi prontera 146/233",
+            "endNpcName": "Snower",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Sneewy",
+                    "location": "/navi louyang 225/248"
+                },
+                {
+                    "name": "Snoowy",
+                    "location": "/navi izlu2dun 131/160"
+                }
+            ],
+            "zone": "Louyang, Outside Byalan Dungeon",
+            "description": "Talk to various npc"
         },
         {
             "day": 11,
@@ -91,7 +410,7 @@
                     "name": "Reliable Girl",
                     "location": "/navi xmas 114/290"
                 },
-                                {
+                {
                     "name": "Noble Boy",
                     "location": "/navi xmas 114/290"
                 },
@@ -99,7 +418,7 @@
                     "name": "Hiding Boy",
                     "location": "/navi xmas 213/160"
                 },
-                                {
+                {
                     "name": "Cozy Girl",
                     "location": "/navi xmas 139/130"
                 },
@@ -107,13 +426,31 @@
                     "name": "Teddy Boy",
                     "location": "/navi xmas 72/107"
                 },
-                                {
+                {
                     "name": "Reliable Girl",
                     "location": "/navi xmas 141/54"
                 }
             ],
             "zone": "Lutie",
-            "description": "Talk to various npc"
+            "description": "Make 7 presents and give them to NPC, see day 0.2 to make presents"
+        },
+        {
+            "day": 12,
+            "type": "Talk",
+            "targets": [],
+            "startLocation": "/navi xmas 132/232",
+            "startNpcName": "Santa",
+            "endLocation": "/navi xmas 132/232",
+            "endNpcName": "Santa",
+            "items": [],
+            "npcs": [
+                {
+                    "name": "Santa",
+                    "location": "/navi xmas 132/232"
+                }
+            ],
+            "zone": "Lutie",
+            "description": "Talk to Santa"
         }
     ]
 }
