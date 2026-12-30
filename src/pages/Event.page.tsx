@@ -23,7 +23,7 @@ export function EventPage() {
         <Anchor href={config.wikiLink}> here</Anchor>
         </Text>
         <Text ta="right" py="md">
-          Credits: Angel of Asgard, Sidaris
+          Credits: Angel of Asgard, Gorou, Sidaris
         </Text>
       </Flex>
       
