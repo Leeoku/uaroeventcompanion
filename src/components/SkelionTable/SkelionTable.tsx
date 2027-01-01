@@ -1,4 +1,4 @@
-import { Center, Container, Group, Table, Text } from "@mantine/core";
+import { Group, Table } from "@mantine/core";
 import skelion from "../../data/skelion.json";
 import { useClipboard } from '@mantine/hooks';
 import { IconCopy } from "@tabler/icons-react";
@@ -39,10 +39,10 @@ function SkelionTable() {
           )}
               <Table.Td>{target.name}</Table.Td>
               <Table.Td>{target.count}</Table.Td>
-              <Table.Td></Table.Td>
-              <Table.Td></Table.Td>
-              <Table.Td></Table.Td>
-              <Table.Td></Table.Td>
+              <Table.Td/>
+              <Table.Td/>
+              <Table.Td/>
+              <Table.Td/>
         </Table.Tr>
       ))
     }
@@ -72,8 +72,8 @@ function SkelionTable() {
             </>
             
           )}
-              <Table.Td></Table.Td>
-              <Table.Td></Table.Td>
+              <Table.Td/>
+              <Table.Td/>
               <Table.Td>{target.itemName}</Table.Td>
               <Table.Td>{target.count}</Table.Td>
               <Table.Td>{target.monster}</Table.Td>
@@ -81,6 +81,8 @@ function SkelionTable() {
         </Table.Tr>
       ))
     }
+    // Catch for all others
+    return null
   });
   return (
       <Table styles={{ td: { textAlign: 'center' }, th: { textAlign: 'center' } }}>

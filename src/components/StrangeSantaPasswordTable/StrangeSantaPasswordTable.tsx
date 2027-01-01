@@ -3,10 +3,10 @@ import christmas2026password from "../../data/christmas2026password.json"
 
 function StrangeSantaPasswordTable() {
     const data = christmas2026password;
-    const passwordRows = data.entries.map((entry, i)=>
+    const passwordRows = data.entries.map((entry)=>
         entry.passwords.map((password, i) =>(
         <Table.Tr key={`${entry.id}-i${i}`}>
-            {i ==0 && (
+            {i === 0 && (
                 <Table.Td rowSpan={entry.passwords.length}>{entry.id}</Table.Td>
             )}
             { i === 0 && (

@@ -15,7 +15,7 @@ function The12DaysTable() {
     const itemCheck = !!day.items?.length;
     const talkCheck = !!day.npcs?.length;
     return (
-      <Table.Tr>
+      <Table.Tr key={day.day}>
         <>
           <Table.Td>{day.day}</Table.Td>
           <Table.Td>{day.type}</Table.Td>
@@ -40,7 +40,7 @@ function The12DaysTable() {
           <List listStyleType="none">
             {targetCheck &&
               day.targets.map((target) => (
-                <List.Item key={`${target.name}-{i}`}>
+                <List.Item key={`${target.name}`}>
                   <Badge color="red" size="sm" mr="xs">
                     Kill
                   </Badge>
@@ -49,8 +49,8 @@ function The12DaysTable() {
               ))}
             {itemCheck &&
               day.items.map((item) => (
-                <List.Item key={`${item.itemName}-{i}`}>
-                  <Badge color="Green" size="sm" mr="xs">
+                <List.Item key={`${item.itemName}`}>
+                  <Badge color="green" size="sm" mr="xs">
                     Gather
                   </Badge>
                   {item.soldByVendor === true && (
@@ -62,8 +62,8 @@ function The12DaysTable() {
                 </List.Item>
               ))}
             {talkCheck &&
-              day.npcs.map((npc, i) => (
-                <List.Item key={`${npc.name}-{i}`}>
+              day.npcs.map((npc) => (
+                <List.Item key={`${npc.name}`}>
                   <Badge color="blue" size="sm" mr="xs">
                     Talk
                   </Badge>

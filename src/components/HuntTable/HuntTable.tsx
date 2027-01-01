@@ -3,7 +3,7 @@ import Hunt from "../../data/hunt.json";
 
 function HuntTable() {
   const data = Hunt;
-  const easyRows = data.easy.map((quest, i) =>
+  const easyRows = data.easy.map((quest) =>
     quest.mobs.map((mob, i) => (
       <Table.Tr key={`${quest.id}-${i}`}>
         {i === 0 && <Table.Td rowSpan={quest.mobs.length}>{quest.id}</Table.Td>}
@@ -13,7 +13,7 @@ function HuntTable() {
     )),
   );
 
-  const hardRows = data.hard.map((quest, i) =>
+  const hardRows = data.hard.map((quest) =>
     quest.mobs.map((mob, i) => (
       <Table.Tr key={`${quest.id}-${i}`}>
         {i === 0 && <Table.Td rowSpan={quest.mobs.length}>{quest.id}</Table.Td>}
